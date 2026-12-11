@@ -165,7 +165,7 @@ Contributions, issues, and feature requests are welcome. Feel free to check [iss
 
 ## 📞 Contact
 
-Your Name - Anbuarasu2017@gmail.com
+Your Name - Anbarasu
 
 Project Link: (https://github.com/Anbarasu2410/LinkedIn-Job-Market-Intelligence-Platform)
 
